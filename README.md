@@ -16,10 +16,10 @@
 4. [The strategy](#the-strategy)
 5. [Measuring and testing](#measuring-and-testing)
 6. [Plan and limits](#plan-and-limits)
-7. [Study guide](#study-guide)
+7. [Terms and takeaways](#terms-and-takeaways)
 8. [What is in this repository](#what-is-in-this-repository)
 
-**Short on time?** Read [At a glance](#at-a-glance). **Studying it?** Go in order, then answer the questions in the [Study guide](#study-guide) without looking.
+**Short on time?** Read [At a glance](#at-a-glance). New words are explained in [Terms and takeaways](#terms-and-takeaways).
 
 ## At a glance
 
@@ -184,7 +184,7 @@ I did not fill in numbers, because I did not have the data.
 - Interview users may return more because they were already motivated, so a control group is needed.
 - Free interviews could reduce paid course sales, so the plan tracks that too.
 
-## Study guide
+## Terms and takeaways
 
 ### Words to know
 
@@ -203,45 +203,6 @@ I did not fill in numbers, because I did not have the data.
 - Choose a metric that is hard to fool. Views can rise while nobody learns anything.
 - Set the rule for stopping an idea before the test starts.
 - Say clearly what you don’t know. A plan with open assumptions is easier to trust and to fix.
-
-### Test yourself
-
-Answer out loud first, then open the answer.
-
-<details>
-<summary><b>Why not measure views?</b></summary>
-
-Autoplay and short clips can raise views without anyone learning. Returning learners show real value.
-
-</details>
-
-<details>
-<summary><b>Why start with students and career switchers?</b></summary>
-
-They have a deadline and an urgent need, so they have a reason to come back often.
-
-</details>
-
-<details>
-<summary><b>What if the practice prompt doesn’t work?</b></summary>
-
-The plan says to stop it if completion drops. I would then look at where users leave before trying the next idea.
-
-</details>
-
-<details>
-<summary><b>How would you know the feature caused the improvement?</b></summary>
-
-Compare with a group that doesn’t get it. Motivated users may return more anyway.
-
-</details>
-
-<details>
-<summary><b>What was the hardest limit?</b></summary>
-
-I had not seen the product or its numbers, so the first 30 days are for learning, not scaling.
-
-</details>
 
 ## What is in this repository
 
