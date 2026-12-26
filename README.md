@@ -1,5 +1,14 @@
 # Product-Space-Interview-Growth-Strategy
 
+<!-- summary -->
+## Summary
+
+- **Problem:** Learners watch an interview once and don't come back.
+- **What I did:** Wrote a growth strategy: causes, target users, three bets, metrics, experiments and a 90-day plan.
+- **Result:** A 7-page proposal with five experiments, each with a clear rule to ship or stop.
+- **Limit:** I had no access to the product or its data, so targets are hypotheses.
+- **Methods:** Jobs-to-be-Done, RICE, North Star metric, A/B test design
+
 <!-- demo -->
 ## The Idea in One Picture
 
