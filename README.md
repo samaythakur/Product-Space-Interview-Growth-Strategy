@@ -1,6 +1,6 @@
 # Product Space Interview Growth Strategy
 
-This is a product strategy proposal for Product Space. People watch an interview video once and don’t come back. My plan turns each interview into practice: watch, answer the same question, compare, and track progress. I had no access to their data, so every idea is a small test.
+This is a product strategy proposal for Product Space. People watch an interview video once and do not come back. My plan turns each interview into practice: watch, answer the same question, compare, and track progress. I had no access to their data, so every idea is a small test.
 
 [Full proposal, 7 pages](Documentation.pdf) | [Project page](https://samaythakur.vercel.app/#product-space-growth)
 
@@ -18,48 +18,39 @@ This is a product strategy proposal for Product Space. People watch an interview
 
 **1. The problem**
 
-- Learners watch an interview video once and don’t come back.
-- Free interviews are everywhere, so making more videos won’t fix it.
+Learners watch an interview video once and do not return. Free interviews are available everywhere, so producing more videos would not solve this.
 
 **2. The basic idea**
 
-- People return to something when it helps them move forward and they can see it.
-- Watching feels useful, but it doesn’t show if you are improving. Practice does.
-- So the interview should be the start of practice, not the end.
+People return to something when it helps them improve and they can see that improvement. Watching a video does not show progress, but practice does. Therefore, the interview should be the beginning of practice, not the end.
 
 **3. Who I chose first**
 
-- Final-year students and career switchers, because they have an interview coming and need to practice now.
+I chose final-year students and career switchers, because they have interviews approaching and need to practice now.
 
 **4. What I would build, and why**
 
-- Practice first: answer the question the guest was asked, then compare. It has high impact and low effort.
-- Interviews sorted by target role, because people look for their own goal.
-- Verified guests and one fixed format, because people act only on advice they trust.
-- A weekly release, because a fixed day builds a habit.
+The plan rests on three ideas.
+
+- **Practice:** The learner answers the same question as the guest and compares the two answers. It has high impact and needs little effort.
+- **Role and routine:** Interviews are sorted by target role, and a new one is released each week to build a habit.
+- **Trust:** Guests are verified and follow one standard format, because people act only on advice they trust.
 
 **5. How I would measure it**
 
-- I count learners who come back in a later week, not views. Autoplay and clips raise views without any learning.
+I would count the learners who return in a later week, not the number of views. Views can increase through autoplay and short clips without anyone learning.
 
 **6. How I would test it**
 
-- Give the feature to one group and not to another. Otherwise I can’t tell if the feature worked or the people were already motivated.
-- Keep the practice question if 20% start it and more people return within 7 days. If not, stop and try the next idea.
-- 90 days: measure first, then launch, then grow what works.
+I would give the feature to one group and compare it with a group that does not have it. Otherwise, the improvement could come from learners who were already motivated. The practice question would stay only if 20% of viewers start it and more of them return within seven days. The full plan covers 90 days: measure, launch, and then expand what works.
 
-**7. What can go wrong**
+**7. What is missing**
 
-- Few guests: start with past learners, and give each guest ready-made clips to share.
-- Cost goes up: turn one recording into an interview, clips and practice questions.
+I did not have access to the company’s data, and I have not interviewed learners. The causes and targets are therefore assumptions, and the first month is planned for testing them.
 
-**8. What is missing**
+**8. What I learned**
 
-- I had no access to their data and have not interviewed learners. So the causes and targets are guesses to check in the first month.
-
-**9. What I learned**
-
-- Decide when to stop an idea before the test starts.
+The rule for stopping an idea should be decided before the test begins.
 
 ## In one picture
 
