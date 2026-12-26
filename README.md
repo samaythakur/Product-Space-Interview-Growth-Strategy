@@ -1,5 +1,12 @@
 # Product-Space-Interview-Growth-Strategy
 
+<!-- demo -->
+## The Idea in One Picture
+
+![Six-step loop: discover, watch, practise, compare, track progress, and suggest the next question](images/loop.png)
+
+*The loop that brings learners back. Read the [full 7-page proposal](Documentation.pdf).*
+
 Project Description-
 1. Executive summary
 
