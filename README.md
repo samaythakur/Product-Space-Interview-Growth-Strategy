@@ -16,32 +16,45 @@ This is a product strategy proposal for Product Space. People watch an interview
 
 ## The project, start to end
 
-**1. The problem**<br>
-Learners watch an interview once and leave. Free interviews are everywhere, so making more videos won’t bring them back.
+**1. The problem**
 
-**2. What I think causes it**<br>
-Watching is passive, there is no reason to return next week, it’s hard to know which advice to trust, and nothing is matched to the learner’s goal.
+- Learners watch an interview once and don’t come back.
+- Free interviews are everywhere, so more videos won’t fix it.
 
-**3. Who I chose first**<br>
-Final-year students and people switching careers. They have an interview coming, so they have a reason to return often.
+**2. What I think causes it**
 
-**4. My three bets**<br>
-First, practice: answer the question the guest was asked, then compare. Second, interviews sorted by target role, then a weekly release. Third, verified guests and one standard format, so people trust it.
+- Watching is passive.
+- There is no reason to return next week.
+- It’s hard to know which advice to trust.
+- Nothing is matched to the learner’s goal.
 
-**5. How I would measure it**<br>
-I would count learners who come back in a later week, not views. Views can go up without anyone learning.
+**3. Who I chose first**
 
-**6. How I would test it**<br>
-Five small experiments, each with a rule for keeping it. For example, keep the practice question if 20% of viewers start it and more people return within 7 days.
+- Final-year students and career switchers.
+- They have an interview coming, so they need to practice now.
 
-**7. The 90-day plan**<br>
-Month one: measure today’s numbers and talk to 8 to 10 users. Month two: start the weekly series and clips. Month three: grow what worked.
+**4. My three bets**
 
-**8. What is missing**<br>
-I have not seen the product’s data or interviewed learners, so the causes and targets are my guesses. That is why the first month is for checking them.
+- Practice: answer the same question, then compare.
+- Interviews sorted by target role, plus a weekly release.
+- Verified guests and one standard format.
 
-**9. What I learned**<br>
-Choose a number that is hard to fool, and decide when to stop an idea before the test starts.
+**5. How I would test it**
+
+- Main number: learners who come back in a later week, not views.
+- Five small experiments, each with a rule for keeping it.
+- 90 days: measure first, then launch, then grow what works.
+
+**6. What is missing**
+
+- I had no access to their data.
+- I have not interviewed learners.
+- So the causes and targets are guesses to check in the first month.
+
+**7. What I learned**
+
+- Choose a number that is hard to fool.
+- Decide when to stop an idea before the test starts.
 
 ## In one picture
 
@@ -53,6 +66,78 @@ Choose a number that is hard to fool, and decide when to stop an idea before the
 | **Compare** | See the practitioner’s answer |
 | **Track** | Progress and the next interview |
 | **Ask** | Suggest a question for the next guest |
+
+## Questions and answers
+
+Click a line to open it.
+
+<details>
+<summary><b>What questions</b></summary>
+
+**What is the idea in one line?**<br>
+Turn each interview into practice: watch, answer, compare and track progress.
+
+**What is your main metric?**<br>
+Weekly returning learners: people who watch at least 60% or try a practice question, and who also came in an earlier week.
+
+**What would you build first?**<br>
+The practice question after each interview. It has high impact and low effort.
+
+**What did you choose not to do?**<br>
+AI-made interviews, heavy gamification and a paywall on everything.
+
+</details>
+
+<details>
+<summary><b>Why questions</b></summary>
+
+**Why not count views?**<br>
+Autoplay and short clips raise views without anyone learning.
+
+**Why students and career switchers first?**<br>
+They have a deadline, so they have a reason to come back often.
+
+**Why would guests take part?**<br>
+They get visibility and a ready kit: three clips, a caption and a tracked link.
+
+**Why not just make more interviews?**<br>
+Free interviews are already everywhere. What is missing is a reason to return.
+
+</details>
+
+<details>
+<summary><b>How questions</b></summary>
+
+**How did you rank the ideas?**<br>
+By reach, impact, confidence and effort. The scores are my judgment, not measured data.
+
+**How would you test the practice idea?**<br>
+Show it to one group and not to another. Keep it if 20% start practicing and more people return within 7 days.
+
+**How does it make money?**<br>
+Interviews stay open. Feedback and progress tracking could be behind sign-up or a paid plan.
+
+**How do you build trust?**<br>
+Check each guest’s background, use one fixed format, label sponsored content, and let learners rate each interview.
+
+</details>
+
+<details>
+<summary><b>What if questions</b></summary>
+
+**What if the practice question fails?**<br>
+Stop it, check where people leave, then try the next idea.
+
+**What if guests don’t join?**<br>
+Start with past learners and guests, and offer them ready-made clips.
+
+**What if people return only because they were already motivated?**<br>
+That is why I need a comparison group that doesn’t get the feature.
+
+**What if the real data proves you wrong?**<br>
+Then the order changes. The first 30 days are there to find that out.
+
+</details>
 
 ## More details
 
@@ -137,32 +222,6 @@ These are starting guesses, not results.
 | **Retention** | The share of users who come back |
 | **Guardrail** | A number that must not get worse while another improves |
 | **Jobs-to-be-Done** | Describing what a user is trying to get done |
-
-</details>
-
-<details>
-<summary><b>Questions you might have</b></summary>
-
-**How does this help the business?**<br>
-Interviews stay open to attract people. Practice feedback and progress tracking could sit behind sign-up or a paid plan. I would watch paid conversion and the cost per weekly learner, using real numbers in week 12.
-
-**Why would guests take part?**<br>
-They get visibility and a ready-made kit: three clips, a caption and a tracked link. Guests would come from past learners, the community and referrals.
-
-**Why not measure views?**<br>
-Autoplay and short clips can raise views without anyone learning. Returning learners show real value.
-
-**Why start with students and career switchers?**<br>
-They have a deadline and an urgent need, so they have a reason to come back often.
-
-**What if the practice prompt doesn’t work?**<br>
-The plan says to stop it if completion drops. I would then look at where users leave before trying the next idea.
-
-**How would you know the feature caused the improvement?**<br>
-Compare with a group that doesn’t get it. Motivated users may return more anyway.
-
-**What was the hardest limit?**<br>
-I had not seen the product or its numbers, so the first 30 days are for learning, not scaling.
 
 </details>
 
