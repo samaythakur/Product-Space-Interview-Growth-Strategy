@@ -16,19 +16,19 @@ This is a product strategy proposal for Product Space. People watch an interview
 
 ## The project, start to end
 
-**1. The problem**
+### 1. The problem
 
 Learners watch an interview video once and do not return. Free interviews are available everywhere, so producing more videos would not solve this.
 
-**2. The basic idea**
+### 2. The basic idea
 
 People return to something when it helps them improve and they can see that improvement. Watching a video does not show progress, but practice does. Therefore, the interview should be the beginning of practice, not the end.
 
-**3. Who I chose first**
+### 3. Who I chose first
 
 I chose final-year students and career switchers, because they have interviews approaching and need to practice now.
 
-**4. What I would build, and why**
+### 4. What I would build, and why
 
 The plan rests on three ideas.
 
@@ -36,32 +36,32 @@ The plan rests on three ideas.
 - **Role and routine:** Interviews are sorted by target role, and a new one is released each week to build a habit.
 - **Trust:** Guests are verified and follow one standard format, because people act only on advice they trust.
 
-**5. How I would measure it**
+### 5. How I would measure it
 
 I would count the learners who return in a later week, not the number of views. Views can increase through autoplay and short clips without anyone learning.
 
-**6. How I would test it**
+### 6. How I would test it
 
 I would give the feature to one group and compare it with a group that does not have it. Otherwise, the improvement could come from learners who were already motivated. The practice question would stay only if 20% of viewers start it and more of them return within seven days. The full plan covers 90 days: measure, launch, and then expand what works.
 
-**7. What is missing**
+### 7. What is missing
 
 I did not have access to the company’s data, and I have not interviewed learners. The causes and targets are therefore assumptions, and the first month is planned for testing them.
 
-**8. What I learned**
+### 8. What I learned
 
 The rule for stopping an idea should be decided before the test begins.
 
-## In one picture
+## The steps at a glance
 
 | Step | What happens |
 |---|---|
-| **Discover** | A shelf for the target role |
-| **Watch** | A structured interview |
-| **Practice** | Answer the same question |
-| **Compare** | See the practitioner’s answer |
-| **Track** | Progress and the next interview |
-| **Ask** | Suggest a question for the next guest |
+| **1. Discover** | A shelf for the target role |
+| **2. Watch** | A structured interview |
+| **3. Practice** | Answer the same question |
+| **4. Compare** | See the practitioner’s answer |
+| **5. Track** | Progress and the next interview |
+| **6. Ask** | Suggest a question for the next guest |
 
 ## More details
 
