@@ -1,82 +1,255 @@
-# Product-Space-Interview-Growth-Strategy
+# Product Space Interview Growth Strategy
 
-<!-- summary -->
-## Summary
+**A plan to turn interviews people watch once into something they come back to practice every week.**
 
-- **Problem:** Learners watch an interview once and don't come back.
+[Full proposal, 7 pages](Documentation.pdf) | [Project page](https://samaythakur.vercel.app/#product-space-growth)
+
+| Made for | When |
+|---|---|
+| Product Space, as a candidate proposal | October 2026 |
+
+## Contents
+
+1. [At a glance](#at-a-glance)
+2. [The idea in one picture](#the-idea-in-one-picture)
+3. [Understand the project](#understand-the-project)
+4. [The strategy](#the-strategy)
+5. [Measuring and testing](#measuring-and-testing)
+6. [Plan and limits](#plan-and-limits)
+7. [Study guide](#study-guide)
+8. [What is in this repository](#what-is-in-this-repository)
+
+**Short on time?** Read [At a glance](#at-a-glance). **Studying it?** Go in order, then answer the questions in the [Study guide](#study-guide) without looking.
+
+## At a glance
+
+- **Problem:** Learners watch an interview once and don’t come back.
 - **What I did:** Wrote a growth strategy: causes, target users, three bets, metrics, experiments and a 90-day plan.
 - **Result:** A 7-page proposal with five experiments, each with a clear rule to ship or stop.
 - **Limit:** I had no access to the product or its data, so targets are hypotheses.
 - **Methods:** Jobs-to-be-Done, RICE, North Star metric, A/B test design
 
-<!-- demo -->
-## The Idea in One Picture
+## The idea in one picture
 
 ![Six-step loop: discover, watch, practise, compare, track progress, and suggest the next question](images/loop.png)
 
-*The loop that brings learners back. Read the [full 7-page proposal](Documentation.pdf).*
+*The loop that brings learners back. The last step suggests questions for the next guest, so it starts again.*
 
-Project Description-
-1. Executive summary
+## Understand the project
 
-Thesis: Content is free everywhere (YouTube, podcasts, blogs). What’s scarce is access to practitioners and a sense of progress. That’s why an interview is a Watch → Practise → Track unit.
-Three bets: Each fixes a diagnosed cause (practice loop for D1, role-based discovery for D4, credibility system for D3). I chose them because they’re low-effort, testable within weeks, and strengthen each other.
-North star (WRIL): “Weekly Returning Interview Learners”. The brief’s goal is recurring use, so the metric must count return behaviour. I avoided raw views because autoplay and clips can inflate them. The 60% watch threshold is a starting hypothesis, and I said I’d calibrate it against real completion curves.
-Weakness to own: WRIL excludes brand-new users, which is why my cost metric uses “new and returning”.
-Assumptions box: I couldn’t see the product, so I said so. If the feature turned out to be something else, such as AI mock interviews, the strategy logic still holds and only the content engine changes.
+### In simple words
 
-2. Diagnosis (D1 to D4)
+Many learners watch an interview video once and never come back. The usual answer is to make more videos. I think that misses the reason.
 
-These are hypotheses about why interview content doesn’t bring people back: passive consumption, no rhythm, a trust gap, no personal path.
-If asked how you’d test them: D1, look at what users do right after watching. D2, look at the time between interview visits. D3, ask trust questions in a survey. D4, look at the shelf’s click-through. That is what the first 30 days do.
+People come back when they feel progress. So in my plan, each interview ends with the same question the guest was asked. You answer it, compare your answer with the expert’s, and see how you improve. Watch, practice, track.
 
-3. Target users
+I also planned a weekly release and checks that every guest is genuine. Because I had no access to real data, each idea is a small test with a rule for when to keep it and when to drop it.
 
-A and B are primary because they have a deadline, actively want insider views, and have urgent need. Urgency drives frequency, and frequency is what makes a feature recurring.
-C is secondary: good for brand and long-term retention, but a weaker acquisition engine.
-Job to be done is a framework term. It describes the outcome the user wants rather than their demographics.
-Honest answer if challenged: the segment choice is a hypothesis. In week 1 I’d check Product Space’s actual user mix.
+### Problem
 
-4. Value proposition
+Interview content is free everywhere, so more videos won’t bring learners back. My view was that people return for progress and for access to practitioners.
 
-Three pillars: insider signal (what was actually asked), role-model proof, and applied practice. Each one is something a blog or video can’t easily copy.
+| Likely cause | Answer in the plan |
+|---|---|
+| **Watching is passive** | A practice question after every interview |
+| **No reason to return this week** | A weekly series in a fixed slot |
+| **Is this advice trustworthy?** | Verified guests, a standard format and ratings |
+| **Nothing fits my goal** | A shelf of interviews for the learner’s target role |
 
-5. Distribution
+### How I would test each cause
 
-P0/P1 are priority levels. P0 is do first, P1 is next.
-Why in-product first: it’s cheapest and reaches people already interested.
-Why guest co-distribution is also P0: guests share with their own networks, which brings borrowed credibility and reach.
-Why SEO is later: it takes time to compound and its confidence is low.
+| Likely cause | What I would check first |
+|---|---|
+| **Watching is passive** | What people do right after an interview ends |
+| **No reason to return** | The time between visits |
+| **Not sure the advice is trustworthy** | Survey questions about trust |
+| **Nothing fits the learner's goal** | Clicks on the shelf for their target role |
 
-6. Engagement loops
+### Who it is for
 
-Hook model (Nir Eyal): trigger → action → variable reward → investment. L3 (users submit questions) is the “investment” part.
-The diagram shows one learner journey: discover → watch → practise → compare → track → ask, then back to discovery. The final step feeds the next guest’s questions, which is what makes it a loop.
-Why version 1 uses self-scoring: it needs no heavy engineering and tells us what learners find useful. AI feedback comes in version 2. Starting with AI feedback would be costly and unproven.
-Why the streak is “light”: heavy gamification is in my “not now” list because it can distract from learning.
+| Group | Why |
+|---|---|
+| **Final-year students, first priority** | They have a deadline and want to know what interviewers look for |
+| **Career switchers, first priority** | They need a believable path into product management |
+| **Early-career product managers, second priority** | Good for long-term use, but less urgent |
 
-7. Content and credibility
+## The strategy
 
-Four pillars: verified, specific, independent, accountable. Trust is the real moat because one generic or promotional interview damages every other interview.
-Quality scorecard (8 out of 10): the threshold is a starting standard I’d tune after seeing real ratings.
-Content-loop diagram: one recording session becomes many assets (the interview, clips, an SEO page, practice questions), so cost per learning asset falls. Measuring drop-offs and ratings then tells us who to invite next.
-“Atomise” just means breaking one piece of content into many smaller ones.
+### The three bets
 
-8. Metrics
+- Interview-to-practice loop: answer the question the guest was asked, then compare answers.
+- Role-based discovery first, then a weekly release.
+- A credibility system, so trust is built into the product instead of claimed.
 
-Stages follow a funnel: discovery → activation → retention → credibility → loop health → business.
-Guardrails are metrics that must not get worse while growth metrics improve.
-Causality note: interview users may retain better simply because they were more motivated. A holdout group (a control that doesn’t get the feature) separates cause from correlation.
-Targets are hypotheses. I said so in the document, and you should say so out loud.
+### The learner’s path
 
-9. Prioritisation and experiments
+| Step | What happens |
+|---|---|
+| **Discover** | A shelf for the target role |
+| **Watch** | A structured interview |
+| **Practice** | Answer the same question |
+| **Compare** | See the practitioner’s answer |
+| **Track** | Progress and the next interview |
+| **Ask** | Suggest a question for the next guest |
 
-RICE = Reach, Impact, Confidence, Effort. I scored qualitatively (High/Med/Low) because I had no data. Then I added a second test: does it strengthen the core loop?
-“Not now” items (heavy gamification, AI-generated interviews) show I made trade-offs instead of listing everything.
-Each experiment has a hypothesis, a design, and a ship-or-kill rule. E1’s 20% minimum and 25% goal are thresholds I’d confirm once I have a baseline. A/B test = random split between those who see the change and those who don’t.
+### Three reasons to come back
 
-10. Plan, economics and risks
+| Reason | How it works |
+|---|---|
+| **Practice** | The learner answers the guest's question, compares answers and scores their own. AI feedback comes later, once the basic version is proven |
+| **Rhythm** | A new interview at the same time every week, with a reminder |
+| **Taking part** | Learners suggest and vote on questions for the next guest |
 
-30/60/90: learn first, build the habit second, scale third.
-Economics formula: the feature is worth running if content cost is less than extra paid conversions × ARPU (average revenue per paid user) plus retention value. I didn’t invent inputs, because I don’t have them.
-Risks: each has a mitigation. The cannibalisation risk is real: free interviews might reduce paid-course demand, so I track interview-to-paid conversion.
+### How trust is built
+
+| Rule | What it means |
+|---|---|
+| **Verified** | Each guest's identity and role are checked |
+| **Specific** | Every interview follows the same format, with no generic advice |
+| **Independent** | Sponsored content is clearly labelled |
+| **Accountable** | Learners rate each interview, and old advice gets a review date |
+
+An interview is published only if it scores at least 8 out of 10 on a quality checklist. That limit is a starting point.
+
+### How people would find it
+
+| Channel | Priority | Why |
+|---|---|---|
+| **Inside the product** | First | Lowest cost, and reaches people who are already interested |
+| **Guests sharing with their networks** | First | Brings reach and trust |
+| **Short clips** | Next | One interview gives five or six clips |
+| **Weekly email or WhatsApp note** | Next | Reminds people to return |
+| **Search pages** | Later | Slow to build, and less certain |
+
+### What I chose not to do
+
+- AI-generated interviews, because they risk trust before it is earned.
+- Heavy gamification, before the core loop is proven.
+- A paywall on everything, because it would hurt discovery.
+
+## Measuring and testing
+
+### How success is measured
+
+North Star metric: Weekly Returning Interview Learners. These are people who watch at least 60% of an interview or try a linked practice question, and who also engaged in an earlier week.
+
+I avoided raw views because autoplay and clips can inflate them. Completion rate, content quality and production cost must not get worse while this grows.
+
+**A weakness of this metric:** it leaves out brand-new users. So the cost metric counts new and returning learners.
+
+### Experiments
+
+| Test | Ship if |
+|---|---|
+| **Practice prompt after an interview** | 20% start practicing and 7-day return improves |
+| **Role-based shelf** | Interview opens within 7 days rise 20% |
+| **Verified badge and summary card** | Completion rises 10% or trust score rises 0.3 |
+| **Weekly release with reminder** | Week-4 retention improves 5 points over control |
+| **Clip styles** | Keep the style with the best click-through |
+
+### How ideas were ranked
+
+| Idea | Decision |
+|---|---|
+| **Practice question after each interview** | Do first: high reach, high impact, low effort |
+| **Shelf for the learner’s target role** | Do first: high reach, low effort |
+| **Verified guest badge and summary card** | Do first: high impact, low effort |
+| **Weekly series, clips and community questions** | Next |
+| **Search pages for each company and question** | Later: high effort, low confidence |
+| **Heavy gamification, AI-made interviews** | Not now |
+
+Ideas were scored high, medium or low on reach, impact, confidence and effort. The scores are my judgment, not measured data.
+
+## Plan and limits
+
+### The 90-day plan
+
+| Step | What happens |
+|---|---|
+| **Days 1–30** | Measure the baseline, talk to 8–10 users, start three tests |
+| **Days 31–60** | Start the weekly series, guest kits and clips |
+| **Days 61–90** | Scale what worked and review the cost |
+
+### When the feature is worth running
+
+It earns its place when:
+
+> Monthly content cost < (extra paid customers × average revenue per customer) + value of the learners who stay
+
+I did not fill in numbers, because I did not have the data.
+
+### Limits
+
+- Causes and targets are hypotheses. The first 30 days exist to test them.
+- Interview users may return more because they were already motivated, so a control group is needed.
+- Free interviews could reduce paid course sales, so the plan tracks that too.
+
+## Study guide
+
+### Words to know
+
+| Term | Plain meaning |
+|---|---|
+| **North Star metric** | The one number that best shows users are getting value |
+| **RICE** | Reach, impact, confidence and effort: a way to rank ideas |
+| **A/B test** | Show two versions to two groups and compare |
+| **Holdout group** | Users who don’t get the change, used for a fair comparison |
+| **Retention** | The share of users who come back |
+| **Guardrail** | A number that must not get worse while another improves |
+| **Jobs-to-be-Done** | Describing what a user is trying to get done |
+
+### What I learned
+
+- Choose a metric that is hard to fool. Views can rise while nobody learns anything.
+- Set the rule for stopping an idea before the test starts.
+- Say clearly what you don’t know. A plan with open assumptions is easier to trust and to fix.
+
+### Test yourself
+
+Answer out loud first, then open the answer.
+
+<details>
+<summary><b>Why not measure views?</b></summary>
+
+Autoplay and short clips can raise views without anyone learning. Returning learners show real value.
+
+</details>
+
+<details>
+<summary><b>Why start with students and career switchers?</b></summary>
+
+They have a deadline and an urgent need, so they have a reason to come back often.
+
+</details>
+
+<details>
+<summary><b>What if the practice prompt doesn’t work?</b></summary>
+
+The plan says to stop it if completion drops. I would then look at where users leave before trying the next idea.
+
+</details>
+
+<details>
+<summary><b>How would you know the feature caused the improvement?</b></summary>
+
+Compare with a group that doesn’t get it. Motivated users may return more anyway.
+
+</details>
+
+<details>
+<summary><b>What was the hardest limit?</b></summary>
+
+I had not seen the product or its numbers, so the first 30 days are for learning, not scaling.
+
+</details>
+
+## What is in this repository
+
+| File | What it is |
+|---|---|
+| [Documentation.pdf](Documentation.pdf) | The full proposal, with the complete reasoning |
+| [images/loop.png](images/loop.png) | The learner loop |
+
+---
+
+Built by [Samay Thakur](https://github.com/samaythakur). More projects on [samaythakur.vercel.app](https://samaythakur.vercel.app/).
