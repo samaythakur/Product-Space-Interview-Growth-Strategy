@@ -14,7 +14,7 @@ This is a product strategy proposal for Product Space. People watch an interview
 
 *The loop that brings learners back. The last step suggests questions for the next guest, so it starts again.*
 
-## The project, start to end
+## Project walkthrough
 
 ### 1. The problem
 
