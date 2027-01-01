@@ -1,6 +1,6 @@
 # Product Space Interview Growth Strategy
 
-This is a product strategy proposal for Product Space. People watch an interview video once and do not come back. My plan turns each interview into practice: watch, answer the same question, compare, and track progress. I had no access to their data, so every idea is a small test.
+This product growth strategy turns one-time interview videos into weekly practice. The 7-page proposal sets out 3 bets, 5 experiments and a 90-day plan.
 
 [Full proposal, 7 pages](Documentation.pdf) | [Project page](https://samaythakur.vercel.app/#product-space-growth)
 
@@ -8,64 +8,53 @@ This is a product strategy proposal for Product Space. People watch an interview
 |---|---|---|
 | Product Space, as a candidate proposal | October 2026 | Jobs-to-be-Done, RICE, North Star metric, A/B test design |
 
-## The idea in one picture
+## The learning loop
 
 ![Six-step loop: discover, watch, practise, compare, track progress, and suggest the next question](images/loop.png)
 
 *The loop that brings learners back. The last step suggests questions for the next guest, so it starts again.*
 
-## Project walkthrough
+## Introduction
 
-### 1. The problem
+Product Space publishes interviews with product practitioners. Many learners watch an interview once and do not return. Free interviews are widely available, so producing more videos would not solve this problem. The proposal examines what would give a learner a reason to come back the following week.
 
-Learners watch an interview video once and do not return. Free interviews are available everywhere, so producing more videos would not solve this.
+I prepared it as a candidate proposal, without access to company data. Each suggestion is therefore written as an idea that can be tested.
 
-### 2. The basic idea
+## Approach
 
-People return to something when it helps them improve and they can see that improvement. Watching a video does not show progress, but practice does. Therefore, the interview should be the beginning of practice, not the end.
+Learners return to a product when it helps them improve and makes that improvement visible. Watching a video does not show progress, but practice does. The interview should therefore be the start of practice, not the end.
 
-### 3. Who I chose first
+Final-year students and career switchers were selected as the first group, because their interviews are close and they need to practice now.
 
-I chose final-year students and career switchers, because they have interviews approaching and need to practice now.
+## Proposed strategy
 
-### 4. What I would build, and why
+The strategy has three product bets.
 
-The plan rests on three ideas.
+- **Practice.** The learner answers the same question as the guest and compares the two answers. This bet comes first, because it has high impact and needs little effort.
+- **Role and routine.** Interviews are organized by target role, and a new interview is released each week to build a habit.
+- **Trust.** Guests are verified and follow one standard format, because learners act only on advice they trust.
 
-- **Practice:** The learner answers the same question as the guest and compares the two answers. It has high impact and needs little effort.
-- **Role and routine:** Interviews are sorted by target role, and a new one is released each week to build a habit.
-- **Trust:** Guests are verified and follow one standard format, because people act only on advice they trust.
+## Measurement framework
 
-### 5. How I would measure it
+The main measure is the number of learners who return in a later week, rather than the number of views. Views can rise through autoplay and short clips without anyone learning more.
 
-I would count the learners who return in a later week, not the number of views. Views can increase through autoplay and short clips without anyone learning.
+## Experimental design
 
-### 6. How I would test it
+Each feature would be released to one group and compared with a control group that does not receive it. Each of the 5 experiments has a rule that is set before it begins. For example, the practice question would be kept only if 20% of viewers begin it and seven-day return improves.
 
-I would give the feature to one group and compare it with a group that does not have it. Otherwise, the improvement could come from learners who were already motivated. The practice question would stay only if 20% of viewers start it and more of them return within seven days. The full plan covers 90 days: measure, launch, and then expand what works.
+## Limitations
 
-### 7. What is missing
+The proposal was written without company data and without learner interviews. The causes and targets are therefore assumptions, and the first month of the 90-day plan is used to test them.
 
-I did not have access to the company’s data, and I have not interviewed learners. The causes and targets are therefore assumptions, and the first month is planned for testing them.
+## Conclusion
 
-### 8. What I learned
+The proposal treats growth as a series of small tests. The rule for stopping an idea should be set before its test begins.
 
-The rule for stopping an idea should be decided before the test begins.
+The [project page](https://samaythakur.vercel.app/#product-space-growth) gives the complete explanation, with pictures and references.
 
-## The steps at a glance
+## Technical details
 
-| Step | What happens |
-|---|---|
-| **1. Discover** | A shelf for the target role |
-| **2. Watch** | A structured interview |
-| **3. Practice** | Answer the same question |
-| **4. Compare** | See the practitioner’s answer |
-| **5. Track** | Progress and the next interview |
-| **6. Ask** | Suggest a question for the next guest |
-
-## More details
-
-Click a line to open it.
+Select a line to open it.
 
 <details>
 <summary><b>How ideas were ranked</b></summary>
@@ -79,7 +68,7 @@ Click a line to open it.
 | **Search pages for each company and question** | Later: high effort, low confidence |
 | **Heavy gamification, AI-made interviews** | Not now |
 
-Ideas were scored high, medium or low on reach, impact, confidence and effort. The scores are my judgment, not measured data.
+Ideas were scored high, medium or low on reach, impact, confidence and effort. The scores reflect my own judgment rather than measured data.
 
 </details>
 
@@ -108,7 +97,7 @@ Ideas were scored high, medium or low on reach, impact, confidence and effort. T
 | **Loop health** | Questions sent in, sign-ups from clips, practice completed | Rising every week |
 | **Business** | Paid conversion and cost per weekly learner | Conversion up, cost down |
 
-These are starting guesses, not results.
+These values are first estimates to be tested, not results.
 
 </details>
 
@@ -126,30 +115,30 @@ These are starting guesses, not results.
 </details>
 
 <details>
-<summary><b>What I chose not to do</b></summary>
+<summary><b>Ideas left out on purpose</b></summary>
 
-- AI-generated interviews, because they risk trust before it is earned.
-- Heavy gamification, before the core loop is proven.
-- A paywall on everything, because it would hurt discovery.
+- Interviews made by AI could reduce trust before it is built.
+- Points and badges were postponed until the practice cycle has been tested.
+- A paywall on everything would let fewer learners find the interviews.
 
 </details>
 
 <details>
-<summary><b>Terms used</b></summary>
+<summary><b>Terms</b></summary>
 
-| Term | Plain meaning |
+| Term | Definition |
 |---|---|
-| **North Star metric** | The one number that best shows users are getting value |
-| **RICE** | Reach, impact, confidence and effort: a way to rank ideas |
-| **A/B test** | Show two versions to two groups and compare |
-| **Holdout group** | Users who don’t get the change, used for a fair comparison |
-| **Retention** | The share of users who come back |
-| **Guardrail** | A number that must not get worse while another improves |
-| **Jobs-to-be-Done** | Describing what a user is trying to get done |
+| **North Star metric** | The North Star metric is the one number that best shows the value users receive. |
+| **RICE** | RICE ranks ideas by reach, impact, confidence and effort. |
+| **A/B test** | An A/B test shows two versions to two groups and compares the results. |
+| **Holdout group** | A holdout group does not get the change, which allows a fair comparison. |
+| **Retention** | Retention is the share of users who come back. |
+| **Guardrail** | A guardrail is a number that must not get worse while another improves. |
+| **Jobs-to-be-Done** | Jobs-to-be-Done is a framework that describes what a user is trying to achieve. |
 
 </details>
 
-## What is in this repository
+## Repository contents
 
 | File | What it is |
 |---|---|
